@@ -11,7 +11,7 @@ Welcome to the CardiacRecorder wiki!
 
 * [Work Distribution](https://github.com/shihab-newaz/CardiacRecorder/wiki/workDistribution)
 
-* [Product Backlog](https://github.com/shihab-newaz/CardiacRecorder/projects?type=new)
+* [Product Backlog](https://github.com/shihab-newaz/CardiacRecorder/projects/1)
 
 * [User Interface Mockup](https://github.com/shihab-newaz/CardiacRecorder/wiki/mockup)
 
