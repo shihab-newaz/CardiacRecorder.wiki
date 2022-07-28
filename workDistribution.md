@@ -10,3 +10,4 @@
 *   Created Unit test for database
 *   created JavaDOC
 *   Worked on README.md file
+*   Created splashscreen with the information of Team Member
