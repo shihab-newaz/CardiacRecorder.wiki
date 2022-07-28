@@ -10,4 +10,3 @@
 *   Created Unit test for database
 *   created JavaDOC
 *   Worked on README.md file
-*   Worked on wiki
