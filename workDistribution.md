@@ -11,3 +11,4 @@
 *   created JavaDOC
 *   Worked on README.md file
 *   Created splashscreen with the information of Team Member
+*   Worked on Projects
