@@ -9,10 +9,15 @@ Welcome to the CardiacRecorder wiki!
 
 ## Project Part Deliverables
 
-*** [Work Distribution](https://github.com/shihab-newaz/CardiacRecorder/wiki/workDistribution)**
-*** [Product Backlog](https://github.com/shihab-newaz/CardiacRecorder/projects?type=new)**
-*** [User Interface Mockup](https://github.com/shihab-newaz/CardiacRecorder/wiki/mockup)**
-*** [Storyboard Sequence](https://github.com/shihab-newaz/CardiacRecorder/wiki/storyboard)**
-*** [UML Class Diagram](https://github.com/shihab-newaz/CardiacRecorder/wiki/uml)**
-*** [JavaDoc](https://github.com/shihab-newaz/CardiacRecorder/wiki/workDistribution)**
+* [Work Distribution](https://github.com/shihab-newaz/CardiacRecorder/wiki/workDistribution
+
+* [Product Backlog](https://github.com/shihab-newaz/CardiacRecorder/projects?type=new)
+
+* [User Interface Mockup](https://github.com/shihab-newaz/CardiacRecorder/wiki/mockup)
+
+* [Storyboard Sequence](https://github.com/shihab-newaz/CardiacRecorder/wiki/storyboard)
+
+* [UML Class Diagram](https://github.com/shihab-newaz/CardiacRecorder/wiki/uml)
+
+* [JavaDoc](https://github.com/shihab-newaz/CardiacRecorder/wiki/workDistribution)
 
