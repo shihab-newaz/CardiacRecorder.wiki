@@ -9,7 +9,7 @@ Welcome to the CardiacRecorder wiki!
 
 ## Project Part Deliverables
 
-* [Work Distribution](https://github.com/shihab-newaz/CardiacRecorder/wiki/workDistribution
+* [Work Distribution](https://github.com/shihab-newaz/CardiacRecorder/wiki/workDistribution)
 
 * [Product Backlog](https://github.com/shihab-newaz/CardiacRecorder/projects?type=new)
 
