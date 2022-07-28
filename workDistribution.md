@@ -21,3 +21,4 @@
 *  Modify the UML as feature added
 *  Created showRecord activity
 *  Contributed to androidCI
+*  Created and work on projects
