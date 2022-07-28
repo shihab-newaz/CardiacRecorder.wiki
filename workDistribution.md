@@ -22,3 +22,4 @@
 *  Created showRecord activity
 *  Contributed to androidCI
 *  Created and work on projects
+*  Hosted Javadoc in github.io
