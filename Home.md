@@ -21,3 +21,5 @@ Welcome to the CardiacRecorder wiki!
 
 * [JavaDoc](https://github.com/shihab-newaz/CardiacRecorder/tree/gh-pages)
 
+* [Demonstration video](https://github.com/shihab-newaz/CardiacRecorder/wiki/videodemonstration)
+
