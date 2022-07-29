@@ -12,11 +12,12 @@
 *   Worked on README.md file
 *   Created splashscreen with the information of Team Member
 *   Worked on Projects
+*  Contribute to UL test of Homepage and RecordActivity page
 
 ## Shihab Newaz(Roll:1807023)
 *  Created User Interface Mockup
 *  Contributed to the app
-*  Conducted UI test
+*  Conducted UI test of splashscreen and showrecordactivity
 *  Worked with SQLite data insertion
 *  Modify the UML as feature added
 *  Created showRecord activity
