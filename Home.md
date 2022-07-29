@@ -17,7 +17,7 @@ Welcome to the CardiacRecorder wiki!
 
 * [Storyboard Sequence](https://github.com/shihab-newaz/CardiacRecorder/wiki/storyboard)
 
-* [UML Class Diagram](https://raw.githubusercontent.com/shihab-newaz/CardiacRecorder/main/UML%20Diagram.png)
+* [UML Class Diagram](https://github.com/shihab-newaz/CardiacRecorder/wiki/uml)
 
 * [JavaDoc](https://github.com/shihab-newaz/CardiacRecorder/tree/gh-pages)
 
