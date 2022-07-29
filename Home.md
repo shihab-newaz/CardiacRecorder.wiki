@@ -15,7 +15,7 @@ Welcome to the CardiacRecorder wiki!
 
 * [User Interface Mockup](https://github.com/shihab-newaz/CardiacRecorder/wiki/mockup)
 
-* [Storyboard Sequence](https://raw.githubusercontent.com/shihab-newaz/CardiacRecorder/main/StoryBoard%20(2).jpeg)
+* [Storyboard Sequence](https://github.com/shihab-newaz/CardiacRecorder/wiki/storyboard)
 
 * [UML Class Diagram](https://raw.githubusercontent.com/shihab-newaz/CardiacRecorder/main/UML%20Diagram.png)
 
