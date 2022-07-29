@@ -1,0 +1,2 @@
+![splashscreenmockup](https://raw.githubusercontent.com/shihab-newaz/CardiacRecorder/main/Mockup/splashScreen.jpg)
+![record](https://raw.githubusercontent.com/shihab-newaz/CardiacRecorder/main/Mockup/RecordCreate.jpg)
