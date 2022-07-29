@@ -19,5 +19,5 @@ Welcome to the CardiacRecorder wiki!
 
 * [UML Class Diagram](https://github.com/shihab-newaz/CardiacRecorder/blob/main/UML%20Diagram.png)
 
-* [JavaDoc](https://github.com/shihab-newaz/CardiacRecorder/wiki/workDistribution)
+* [JavaDoc](https://github.com/shihab-newaz/CardiacRecorder/tree/gh-pages)
 
