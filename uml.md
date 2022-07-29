@@ -1,0 +1,1 @@
+![uml](https://raw.githubusercontent.com/shihab-newaz/CardiacRecorder/main/UML%20Diagram.png)
